@@ -1,0 +1,88 @@
+{
+  "gruplar": [
+    {
+      "id": 1,
+      "adi": "Perakende"
+    },
+    {
+      "id": 2,
+      "adi": "Toptan"
+    },
+    {
+      "id": 3,
+      "adi": "Kurumsal"
+    }
+  ],
+  "cariler": [
+    {
+      "id": 1,
+      "unvan": "Anadolu Gıda San. Tic. A.Ş.",
+      "vergiNo": "1234567890",
+      "cariTipi": "Musteri",
+      "durum": "Aktif",
+      "grupId": 2,
+      "grupAdi": "Toptan",
+      "sehir": "Ankara"
+    },
+    {
+      "id": 2,
+      "unvan": "Ege Ambalaj Ltd. Şti.",
+      "vergiNo": "9876543217",
+      "cariTipi": "Tedarikci",
+      "durum": "Aktif",
+      "grupId": 3,
+      "grupAdi": "Kurumsal",
+      "sehir": "İzmir"
+    },
+    {
+      "id": 3,
+      "unvan": "Marmara Lojistik Hizmetleri",
+      "vergiNo": "1112223339",
+      "cariTipi": "HerIkisi",
+      "durum": "Pasif",
+      "grupId": 1,
+      "grupAdi": "Perakende",
+      "sehir": "İstanbul"
+    },
+    {
+      "unvan": "ABC Teknoloji San. ve Tic. Ltd. Şti.",
+      "vergiNo": "1234567890",
+      "cariTipi": "Musteri",
+      "durum": "Aktif",
+      "grupId": 3,
+      "grupAdi": "Kurumsal",
+      "sehir": "İstanbul",
+      "id": 4
+    },
+    {
+      "unvan": "Marmara Lojistik Hizmetleri Ltd. Şti.",
+      "vergiNo": "1234567890",
+      "cariTipi": "Musteri",
+      "durum": "Pasif",
+      "grupId": 2,
+      "grupAdi": "Toptan",
+      "sehir": "Bursa",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "unvan": "Vizyon Medikal Ürünler Ltd. Şti.",
+      "vergiNo": "6655443322",
+      "cariTipi": "HerIkisi",
+      "durum": "Aktif",
+      "grupId": 1,
+      "grupAdi": "Perakende",
+      "sehir": "Ankara"
+    },
+    {
+      "unvan": "Anadolu Gıda San. ve Tic. A.Ş.",
+      "vergiNo": "1234567890",
+      "cariTipi": "Tedarikci",
+      "durum": "Pasif",
+      "grupId": 2,
+      "grupAdi": "Toptan",
+      "sehir": "Eskişehir",
+      "id": 7
+    }
+  ]
+}

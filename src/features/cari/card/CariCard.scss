@@ -1,0 +1,50 @@
+.cari-card {
+  max-width: 760px;
+
+  h1 { margin: 0 0 1.25rem; font-size: 1.5rem; }
+}
+
+.form-section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem;
+
+  h2 { margin: 0 0 1rem; font-size: 1rem; }
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 220px;
+
+  &--wide { flex-basis: 100%; }
+  label { font-size: 0.85rem; color: var(--muted); }
+  &__error { font-size: 0.8rem; color: var(--danger); }
+}
+
+.picker {
+  display: flex;
+  gap: 0.5rem;
+  input { flex: 1; background: var(--canvas); }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+
+  &__spacer { flex: 1; }
+}
+
+.cari-card--modal .form-section { border: 0; padding: 0; }
